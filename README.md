@@ -185,4 +185,3 @@ AI-Customer-Segmentation-Analytics/
 Aspiring Data Scientist | Machine Learning Enthusiast | Python Developer
 
 
-If you found this project useful, please consider giving it a ⭐ on GitHub. It helps support future development and encourages further contributions.
